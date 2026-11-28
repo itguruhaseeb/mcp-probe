@@ -1,0 +1,56 @@
+{
+  "tool": "mcp-probe harvest",
+  "source": "https://registry.modelcontextprotocol.io/v0/servers",
+  "snapshotDate": "2026-11-28T21:06:25.263Z",
+  "registryPagesSwept": 3004,
+  "versionRowsFetched": 300328,
+  "sweepComplete": true,
+  "uniqueServers": 76968,
+  "activeServers": 75814,
+  "githubTopicMcpServerRepos": 48764,
+  "lifecycle": {
+    "active": 75814,
+    "deprecated": 1154
+  },
+  "deploymentModel": {
+    "counts": {
+      "remote": 47163,
+      "package": 23945,
+      "both": 5131,
+      "none": 729
+    },
+    "pct": {
+      "remoteOnly": 61.3,
+      "packageOnly": 31.1,
+      "both": 6.7,
+      "none": 0.9
+    }
+  },
+  "packageEcosystems": {
+    "npm": 20251,
+    "pypi": 5903,
+    "oci": 2150,
+    "mcpb": 2008,
+    "nuget": 195,
+    "cargo": 177
+  },
+  "packageTransports": {
+    "stdio": 28722,
+    "streamable-http": 638,
+    "sse": 33
+  },
+  "remoteTransports": {
+    "streamable-http": 51550,
+    "sse": 1138
+  },
+  "schemaVersionDrift": {
+    "2025-12-11": 73292,
+    "2025-09-29": 1966,
+    "2025-10-17": 929,
+    "2025-07-09": 623,
+    "2025-09-16": 156,
+    "unknown": 2
+  },
+  "launchableNpmStdio": 20133,
+  "launchableNpmStdioPct": 26.2
+}
